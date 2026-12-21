@@ -1,0 +1,227 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #07150e;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.game-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+header h1 {
+    color: #e8ffb0;
+    font-size: 35px;
+    text-shadow: 0 0 15px #36ff59;
+}
+
+header p {
+    color: #8be79b;
+    letter-spacing: 5px;
+    margin: 10px;
+}
+
+.top-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.fighter-info {
+    width: 38%;
+    text-align: left;
+}
+
+.fighter-info h3 {
+    margin-bottom: 8px;
+}
+
+.enemy-info {
+    text-align: right;
+}
+
+.health-bg {
+    height: 22px;
+    background: #333;
+    border: 2px solid white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.health {
+    height: 100%;
+    width: 100%;
+    transition: width 0.2s;
+}
+
+.player-health {
+    background: linear-gradient(90deg, #00b84a, #a5ff00);
+}
+
+.bot-health {
+    background: linear-gradient(90deg, #ff9b00, #ed1717);
+}
+
+.timer {
+    color: #fff;
+    font-weight: bold;
+}
+
+#timer {
+    font-size: 35px;
+    color: #ffe66b;
+}
+
+.difficulty {
+    margin: 15px;
+}
+
+button {
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    filter: brightness(1.2);
+}
+
+.difficulty button {
+    background: #315b3a;
+    color: white;
+}
+
+.difficulty button.selected {
+    background: #e6b52b;
+    color: black;
+}
+
+.arena {
+    position: relative;
+    width: 100%;
+    border: 4px solid #7ba34a;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 25px #23964b;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #173b24;
+}
+
+.message {
+    position: absolute;
+    top: 35%;
+    width: 100%;
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 12px black;
+    pointer-events: none;
+}
+
+#startBtn {
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #f0b72c;
+    color: #111;
+    font-size: 17px;
+    white-space: nowrap;
+}
+
+.cooldowns {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.skill {
+    background: #142d1c;
+    border: 1px solid #478451;
+    border-radius: 8px;
+    padding: 12px 5px;
+}
+
+.skill b {
+    display: block;
+    font-size: 25px;
+    color: #e5ff7a;
+}
+
+.skill span {
+    display: block;
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.skill small {
+    color: #8cff9e;
+}
+
+.instructions {
+    margin: 25px 0;
+    padding: 20px;
+    background: #102719;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.instructions h2 {
+    color: #b5ff9b;
+    margin-bottom: 10px;
+}
+
+.restart {
+    background: #d49b20;
+    color: #111;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+@media(max-width: 650px) {
+    body {
+        padding: 5px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .cooldowns {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .skill span {
+        font-size: 10px;
+    }
+
+    .top-panel {
+        gap: 8px;
+    }
+
+    .fighter-info h3 {
+        font-size: 11px;
+    }
+}
