@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đấu Võ Sinh Tồn - Rừng Tre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <header>
+        <h1>⚔ ĐẤU VÕ SINH TỒN ⚔</h1>
+        <p>CHIẾN TRƯỜNG RỪNG TRE</p>
+    </header>
+
+    <div class="top-panel">
+        <div class="fighter-info">
+            <h3>🥷 NGƯỜI CHƠI</h3>
+            <div class="health-bg">
+                <div id="playerHealth" class="health player-health"></div>
+            </div>
+            <span id="playerHP">100 / 100</span>
+        </div>
+
+        <div class="timer">
+            <div id="timer">60</div>
+            <span>THỜI GIAN</span>
+        </div>
+
+        <div class="fighter-info enemy-info">
+            <h3>👹 ĐỐI THỦ BOT</h3>
+            <div class="health-bg">
+                <div id="botHealth" class="health bot-health"></div>
+            </div>
+            <span id="botHP">100 / 100</span>
+        </div>
+    </div>
+
+    <div class="difficulty">
+        <span>ĐỘ KHÓ BOT:</span>
+        <button onclick="setDifficulty('easy')" id="easy">DỄ</button>
+        <button onclick="setDifficulty('medium')" id="medium" class="selected">VỪA</button>
+        <button onclick="setDifficulty('hard')" id="hard">KHÓ</button>
+    </div>
+
+    <div class="arena">
+        <canvas id="gameCanvas" width="1000" height="500"></canvas>
+
+        <div id="message" class="message">
+            SẴN SÀNG CHIẾN ĐẤU!
+        </div>
+
+        <button id="startBtn" onclick="startGame()">BẮT ĐẦU CHIẾN ĐẤU</button>
+    </div>
+
+    <div class="cooldowns">
+        <div class="skill">
+            <b>P</b>
+            <span>Đấm thường</span>
+            <small id="cdP">Sẵn sàng</small>
+        </div>
+
+        <div class="skill">
+            <b>I</b>
+            <span>Đánh xuống đầu</span>
+            <small id="cdI">Sẵn sàng</small>
+        </div>
+
+        <div class="skill">
+            <b>L</b>
+            <span>Gạt chân</span>
+            <small id="cdL">Sẵn sàng</small>
+        </div>
+
+        <div class="skill">
+            <b>K</b>
+            <span>Cù chỏ</span>
+            <small id="cdK">Sẵn sàng</small>
+        </div>
+
+        <div class="skill">
+            <b>M</b>
+            <span>Liên hoàn đấm</span>
+            <small id="cdM">Sẵn sàng</small>
+        </div>
+
+        <div class="skill">
+            <b>O</b>
+            <span>Lộn vòng né</span>
+            <small id="cdO">Sẵn sàng</small>
+        </div>
+    </div>
+
+    <div class="instructions">
+        <h2>🎮 HƯỚNG DẪN ĐIỀU KHIỂN</h2>
+        <p>A: Sang trái | D: Sang phải | SPACE: Nhảy</p>
+        <p>P: Đấm | I: Đánh xuống đầu | L: Gạt chân</p>
+        <p>K: Cù chỏ | M: Liên hoàn đấm | O: Lộn vòng né</p>
+    </div>
+
+    <button class="restart" onclick="startGame()">↻ CHƠI LẠI</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
